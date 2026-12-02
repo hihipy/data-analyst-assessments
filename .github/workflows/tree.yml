@@ -17,7 +17,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
 
       - name: Rebuild the tree in README.md
         run: python3 .github/scripts/update_readme_tree.py
